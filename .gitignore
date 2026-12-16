@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.bak
+
+# Dataset (CC BY-ND 4.0; downloaded by data/download_bciciv2a.py, never committed)
+data/raw/
+data/prepared/
+*.mat
+*.gdf
+
+# Re-run outputs (the published caches live in caches/)
+outputs/*
+!outputs/.gitkeep
+
+# Logs and local Optuna runs
+*.log
+results/autosearch/runs/
+results/autosearch/diag/
+
+# Local notes, not for the public repo
+RELEASE_CHECKLIST.md
+environment.raw_export.yml

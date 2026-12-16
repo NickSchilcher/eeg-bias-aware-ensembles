@@ -1,0 +1,10 @@
+# Python 3.11 was used (conda env "eegpt311"). For the exact versions, see environment.yml.
+# Numpy-only reproduction of the results tables (analysis/reproduce_tables.py) needs just numpy.
+numpy
+scipy
+scikit-learn
+torch            # install the build matching your CUDA version from pytorch.org
+optuna
+pyriemann
+catboost         # Table 4 CatBoost stacker only
+matplotlib       # figures only
